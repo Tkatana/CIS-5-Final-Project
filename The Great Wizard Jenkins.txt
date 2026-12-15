@@ -1,8 +1,0 @@
-Hero: The Great Wizard Jenkins
-
-STRENGTH:          12
-DEXTERITY:          6
-CONSTITUTION:      11
-INTELLIGENCE:      15
-WISDOM:            12
-CHARISMA:          12
