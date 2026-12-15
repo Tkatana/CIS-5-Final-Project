@@ -1,8 +1,0 @@
-Hero: pooooooooooo poooooooooooooo
-
-STRENGTH:          14
-DEXTERITY:         10
-CONSTITUTION:      15
-INTELLIGENCE:      13
-WISDOM:            16
-CHARISMA:           9

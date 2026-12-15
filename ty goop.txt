@@ -1,8 +1,0 @@
-Hero: ty goop
-
-STRENGTH:           8
-DEXTERITY:         17
-CONSTITUTION:      14
-INTELLIGENCE:      14
-WISDOM:             8
-CHARISMA:           7
