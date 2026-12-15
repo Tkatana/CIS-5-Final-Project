@@ -1,0 +1,8 @@
+Hero: Ty god
+
+STRENGTH:          11
+DEXTERITY:         12
+CONSTITUTION:      11
+INTELLIGENCE:       8
+WISDOM:             6
+CHARISMA:           8
